@@ -17,7 +17,7 @@ Predicts how many built boards of an analog circuit will pass, and which parts m
 
 | Circuit | Cheapest parts | Suggested parts | Better parts needed |
 |---|---|---|---|
-| Transistor amplifier | 90.7 % pass | 99.7 % | 2 of 8 |
+| Transistor amplifier | 90.6 % pass | 99.7 % | 2 of 8 |
 | Low-pass filter | 36.3 % | 99.9 % | 2 of 4 |
 | Difference amplifier | 7.3 % | 99.1 % | 4 of 4 |
 | 5 V supply | 58.6 % | 100 % | 3 of 4 |
