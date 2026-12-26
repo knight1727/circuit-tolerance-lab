@@ -1,0 +1,9 @@
+{
+  "name": "circuit-tolerance-lab",
+  "version": "1.0.0",
+  "description": "Circuit simulator that predicts how many built boards will meet the specification and which parts must be precise",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node scripts/serve.js", "test": "node --test", "experiments": "node scripts/experiments.js" }
+}
